@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 9,
+    "currency": "$",
+    "period": "month",
+    "description": "Perfect for individuals and small teams just getting started",
+    "features": [
+      "5 GB Storage",
+      "Up to 10 Users",
+      "Email Support",
+      "Basic Analytics",
+      "Mobile App Access"
+    ],
+    "popular": false
+  },
+  {
+    "id": 2,
+    "name": "Professional",
+    "price": 29,
+    "currency": "$",
+    "period": "month",
+    "description": "Ideal for growing businesses that need advanced features",
+    "features": [
+      "50 GB Storage",
+      "Up to 50 Users",
+      "Priority Email Support",
+      "Advanced Analytics",
+      "Mobile App Access",
+      "Custom Branding",
+      "API Access",
+      "Team Collaboration Tools"
+    ],
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Enterprise",
+    "price": 99,
+    "currency": "$",
+    "period": "month",
+    "description": "Built for large organizations with dedicated support and unlimited scale",
+    "features": [
+      "Unlimited Storage",
+      "Unlimited Users",
+      "24/7 Phone & Email Support",
+      "Advanced Analytics & Reporting",
+      "Mobile App Access",
+      "Custom Branding",
+      "API Access",
+      "Team Collaboration Tools",
+      "Dedicated Account Manager",
+      "Custom Integrations",
+      "SLA Guarantee"
+    ],
+    "popular": false
+  }
+]
