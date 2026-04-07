@@ -4,7 +4,7 @@
     "name": "Basic",
     "price": 9,
     "currency": "$",
-    "period": "month",
+    "period": "Month",
     "description": "Perfect for individuals and small teams just getting started",
     "features": [
       "5 GB Storage",
@@ -20,7 +20,7 @@
     "name": "Professional",
     "price": 29,
     "currency": "$",
-    "period": "month",
+    "period": "for 3 Months",
     "description": "Ideal for growing businesses that need advanced features",
     "features": [
       "50 GB Storage",
@@ -39,7 +39,7 @@
     "name": "Enterprise",
     "price": 99,
     "currency": "$",
-    "period": "month",
+    "period": "Half Yearly",
     "description": "Built for large organizations with dedicated support and unlimited scale",
     "features": [
       "Unlimited Storage",
